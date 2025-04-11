@@ -1,3 +1,4 @@
+{{--
 <!DOCTYPE html>
 <html lang="ja">
 
@@ -19,25 +20,29 @@
             </nav>
         </div>
     </header>
-
-    <main class="main">
-        <h1>aboutページです。</h1>
-        <section class="user-list">
-            <h2>ユーザー一覧</h2>
-            <ul>
-                @foreach ($users as $user)
-                    <li>
-                        {{ $user->name }}<br>
-                        所属企業：{{ $user->company->name ?? '未所属' }}
-                    </li>
-                @endforeach
-            </ul>
-        </section>
-    </main>
-
     <footer class="footer">
         <p>フッターです。</p>
     </footer>
 </body>
 
-</html>
+</html> --}}
+
+@extends('front.layouts.front')
+
+@section('content')
+    <main class="main">
+        <section class="section">
+            <h2>aboutページです。</h2>
+
+            <h3>ユーザー一覧</h3>
+            <ul>
+                @foreach ($users as $user)
+                    <li>
+                        <p>{{ $user->name }}</p>
+                        <p>所属企業：{{ $user->company->name ?? '未所属' }}</p>
+                    </li>
+                @endforeach
+            </ul>
+        </section>
+    </main>
+@endsection

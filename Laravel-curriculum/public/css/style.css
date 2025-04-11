@@ -77,3 +77,22 @@ body {
   margin-bottom: 20px;
   font-size: 18px;
 }
+
+.nav a {
+  color: #4e65ba;
+}
+
+.link-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+a {
+  color: #4e65ba;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
