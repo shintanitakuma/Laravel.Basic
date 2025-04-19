@@ -1,6 +1,10 @@
+/* 共通レイアウト */
+
 body {
   margin: 0;
+  padding: 0;
   font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+  background-color: #f9f9f9;
   color: #000;
 }
 
@@ -34,8 +38,12 @@ body {
 }
 
 .main {
+  max-width: 800px;
+  margin: 40px auto;
   padding: 40px;
   background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
 }
 
 .main h1 {
@@ -95,4 +103,87 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+/* 入力フォーム関連 */
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #fdfdfd;
+}
+
+form button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+/* 一覧・詳細ページ */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.book-details p {
+  margin: 10px 0;
+}
+
+/* リンク・アクション */
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.edit-link,
+.delete-button,
+.back-link {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.delete-button {
+  background-color: #dc3545;
+}
+
+.delete-button:hover {
+  background-color: #c82333;
+}
+
+/* 小さめボタンもサポート */
+button[type="button"] {
+  background-color: #6c757d;
+}
+
+button[type="button"]:hover {
+  background-color: #5a6268;
 }

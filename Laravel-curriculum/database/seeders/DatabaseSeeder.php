@@ -17,7 +17,12 @@ class DatabaseSeeder extends Seeder
         $this->call(CompaniesTableSeeder::class);
 
         // usersテーブルのシーディング（ユーザー10名を登録）
-        $this->call(UserSeeder::class);  // ← ここを追加！
+        $this->call(UserSeeder::class);
+
+        // Bookテーブルのシーディング（ユーザー10名を登録）
+        $this->call(BookSeeder::class);
+
+        $this->call(AuthorSeeder::class);
 
         // 既存データがない場合のみ「Test User」を作成
         User::firstOrCreate(

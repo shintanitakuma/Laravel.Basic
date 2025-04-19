@@ -1,17 +1,27 @@
-@extends('front.layouts.front')
+@extends('front.layouts.app')
 
 @section('content')
-    <main class="main">
-        <section>
-            <h1>著書詳細ページ</h1>
+  <main class="main">
+    <section>
+      <h1>著書詳細ページです。</h1>
 
-            <h2>{{ $book->title }}</h2>
-            <p>著者：
-                {{ $book->author->name ?? '著者情報なし' }}
-            </p>
-            <p>コメント：{{ $book->comment }}</p>
+      <div class="action-links">
+        <a href="{{ route('books.edit', $book->id) }}" class="edit-link">編集</a>
 
-            <a href="{{ route('books.index') }}">← 著書一覧へ戻る</a>
-        </section>
-    </main>
+        <form action="{{ route('books.destroy', $book->id) }}" method="POST" onsubmit="return confirm('本当に削除しますか？');" style="display:inline;">
+          @csrf
+          @method('DELETE')
+          <button type="submit" class="delete-button">削除</button>
+        </form>
+
+        <a href="{{ route('books.index') }}" class="back-link">← 一覧に戻る</a>
+      </div>
+
+      <div class="book-details">
+        <p><strong>著書名:</strong> {{ $book->title }}</p>
+        <p><strong>著者名:</strong> {{ $book->author->name }}</p>
+        <p><strong>コメント:</strong> {{ $book->comment }}</p>
+      </div>
+    </section>
+  </main>
 @endsection
