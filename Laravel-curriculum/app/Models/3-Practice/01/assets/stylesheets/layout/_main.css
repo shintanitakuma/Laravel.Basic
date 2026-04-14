@@ -1,0 +1,11 @@
+.l-main {
+  display: flex;
+}
+
+@media screen and (max-width: 795px) {
+
+  .l-main {
+    flex-direction: column;
+  }
+
+}

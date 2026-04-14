@@ -1,0 +1,74 @@
+.p-about {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 90px 20px;
+}
+
+.p-about__content {
+  margin-top: 60px;
+}
+
+.p-about__images {
+  display: flex;
+  justify-content: space-between;
+  gap: 4%;
+}
+
+.p-about__images:nth-child(n+2) {
+  margin-top: 30px;
+}
+
+.p-about__images:nth-child(n+2) {
+  flex-direction: row-reverse;
+}
+
+.p-about__jpg {
+  object-fit: cover;
+  border-radius: 10px;
+  height: 300px;
+}
+
+.p-about__img:nth-child(-n+1) .p-about__jpg {
+  width: 660px;
+}
+
+.p-about__img:nth-child(n+2) .p-about__jpg {
+  width: 400px;
+}
+
+@media screen and (max-width: 795px) {
+
+  .p-about__images {
+    flex-direction: column;
+  }
+
+  .p-about__images:nth-child(n+2) {
+    flex-direction: column-reverse;
+
+  }
+
+  .p-about__img:nth-child(n+2) {
+    margin-top: 30px;
+  }
+
+  .p-about__images:nth-child(n+2) .p-about__img:nth-child(n+2) {
+    margin-top: 0;
+  }
+
+  .p-about__images:nth-child(n+2) .p-about__img:nth-child(-n+1) {
+    margin-top: 30px;
+  }
+
+  .p-about__img .p-about__jpg {
+    height: 200px;
+  }
+
+  .p-about__img:nth-child(-n+1) .p-about__jpg {
+    width: 100%;
+  }
+
+  .p-about__img:nth-child(n+2) .p-about__jpg {
+    width: 100%;
+  }
+
+}

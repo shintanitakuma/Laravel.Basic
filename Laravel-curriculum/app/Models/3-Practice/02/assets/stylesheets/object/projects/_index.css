@@ -1,0 +1,14 @@
+/* 共通スタイルは外に書く */
+.site {
+  position: relative;
+}
+
+@media screen and (min-width: 796px) { /* pc用スタイル */
+
+
+}
+
+@media screen and (max-width: 795px) { /* sp用スタイル */
+
+
+}

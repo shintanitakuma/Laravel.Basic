@@ -1,0 +1,30 @@
+.p-fv {
+  background-image: url(../../../../assets/images/hero.jpg);
+  background-size: cover;
+  min-height: 900px;
+  position: relative;
+  background-repeat: no-repeat;
+}
+
+.p-fv__title {
+  min-width: 100%;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: 38px;
+}
+
+@media screen and (max-width: 795px) {
+
+  .p-fv {
+    height: 700px;
+  }
+
+  .p-fv__title {
+    font-size: 27px;
+  }
+
+}
